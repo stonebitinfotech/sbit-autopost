@@ -1,0 +1,109 @@
+{
+ "beats": [
+  [
+   "hook",
+   "You uninstalled one app, and your product data disappeared with it.",
+   {
+    "lines": [
+     "Uninstalled",
+     "one app…"
+    ],
+    "italic": "and the data went too",
+    "emoji": "😶",
+    "night": true
+   }
+  ],
+  [
+   "big",
+   "Size charts, custom fields, product specs. All stored in metafields.",
+   {
+    "lines": [
+     "Your metafields",
+     "were in there."
+    ],
+    "accent": 1,
+    "emoji": "📦"
+   }
+  ],
+  [
+   "question",
+   "Most backup apps don't even save metafields.",
+   {}
+  ],
+  [
+   "brand",
+   "Sbit does.",
+   {
+    "tag": "Metafields and metaobjects included."
+   }
+  ],
+  [
+   "chips",
+   "Products, metafields, metaobjects, files, pages. Pick what to save, or save everything.",
+   {
+    "items": [
+     "Products",
+     "Metafields",
+     "Metaobjects",
+     "Files",
+     "Pages",
+     "Collections"
+    ]
+   }
+  ],
+  [
+   "zip",
+   "All twenty-five data types go into one secure ZIP.",
+   {}
+  ],
+  [
+   "history",
+   "When something goes missing, open a backup from before.",
+   {}
+  ],
+  [
+   "restore",
+   "Tick metafields, and restore.",
+   {
+    "click": true
+   }
+  ],
+  [
+   "big",
+   "Your custom data is back where it belongs.",
+   {
+    "lines": [
+     "Custom data",
+     "back."
+    ],
+    "accent": 1,
+    "emoji": "✅"
+   }
+  ],
+  [
+   "toggle",
+   "Turn on automatic backups once, and stop worrying.",
+   {}
+  ],
+  [
+   "cta",
+   "Protect every field. Get Sbit free on the Shopify App Store.",
+   {
+    "head": "Back it all up."
+   }
+  ]
+ ],
+ "reel_pick": [
+  2,
+  4
+ ],
+ "caption_video": "Uninstalled an app and lost your metafields? 😶\n\nMost backup apps skip metafields and metaobjects. Sbit backs them up, with 23 more data types.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup",
+ "caption_reel": "Most backup apps don't save metafields. Sbit does 📦\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup",
+ "id": "s02",
+ "font": "mont",
+ "music": [
+  "lofi",
+  84
+ ],
+ "palette": "night"
+}

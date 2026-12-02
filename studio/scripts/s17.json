@@ -1,0 +1,92 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Deleted one collection? You don't need to restore your whole store.",
+   {
+    "lines": [
+     "DELETED ONE",
+     "COLLECTION?"
+    ],
+    "accent": 1,
+    "emoji": "🙈"
+   }
+  ],
+  [
+   "big",
+   "Restore just that. Nothing else changes.",
+   {
+    "lines": [
+     "RESTORE",
+     "JUST THAT."
+    ],
+    "accent": 1,
+    "emoji": "🎯"
+   }
+  ],
+  [
+   "brand",
+   "Here's how, with Sbit.",
+   {
+    "tag": "Restore only what you need."
+   }
+  ],
+  [
+   "history",
+   "Step one. Open a backup from before you deleted it.",
+   {}
+  ],
+  [
+   "restore",
+   "Step two. Tick collections only.",
+   {
+    "click": false
+   }
+  ],
+  [
+   "restore_keep",
+   "Everything you didn't tick stays untouched.",
+   {}
+  ],
+  [
+   "restore",
+   "Step three. Hit restore.",
+   {
+    "click": true,
+    "fast": true
+   }
+  ],
+  [
+   "big",
+   "Your collection is back, with its products.",
+   {
+    "lines": [
+     "COLLECTION",
+     "BACK."
+    ],
+    "accent": 1,
+    "emoji": "✅"
+   }
+  ],
+  [
+   "cta",
+   "Restore only what you need. Sbit, free. Link in bio.",
+   {
+    "head": "UNDO IT."
+   }
+  ]
+ ],
+ "reel_pick": [
+  3,
+  6
+ ],
+ "caption_video": "Deleted one collection? Restore just that 🙈\n\n1. Open a backup from before\n2. Tick collections only\n3. Hit restore\n\nEverything else stays untouched.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup",
+ "caption_reel": "Restore one collection without touching the rest 🎯\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup",
+ "id": "s17",
+ "font": "mont",
+ "music": [
+  "lofi",
+  84
+ ],
+ "palette": "night"
+}

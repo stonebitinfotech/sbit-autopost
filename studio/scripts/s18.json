@@ -1,0 +1,96 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Every Shopify store needs these three safety habits.",
+   {
+    "lines": [
+     "3 safety",
+     "habits"
+    ],
+    "italic": "for every Shopify store",
+    "emoji": "✅"
+   }
+  ],
+  [
+   "big",
+   "Habit one. Automatic backups.",
+   {
+    "lines": [
+     "#1",
+     "Auto backups."
+    ],
+    "accent": 1,
+    "emoji": "🔁"
+   }
+  ],
+  [
+   "toggle",
+   "Turn them on once, and forget.",
+   {}
+  ],
+  [
+   "big",
+   "Habit two. Back up before every big change.",
+   {
+    "lines": [
+     "#2",
+     "Back up before changes."
+    ],
+    "accent": 1,
+    "emoji": "✋"
+   }
+  ],
+  [
+   "export",
+   "One click export before theme edits or imports.",
+   {}
+  ],
+  [
+   "big",
+   "Habit three. Know how to restore.",
+   {
+    "lines": [
+     "#3",
+     "Know how to restore."
+    ],
+    "accent": 1,
+    "emoji": "🧠"
+   }
+  ],
+  [
+   "restore",
+   "Pick a backup, tick what you need, restore.",
+   {
+    "click": true
+   }
+  ],
+  [
+   "brand",
+   "Sbit covers all three.",
+   {
+    "tag": "Back up everything. Restore anytime."
+   }
+  ],
+  [
+   "cta",
+   "Build the habit. Get Sbit free on the Shopify App Store.",
+   {
+    "head": "Stay safe."
+   }
+  ]
+ ],
+ "reel_pick": [
+  1,
+  2
+ ],
+ "caption_video": "3 safety habits for every Shopify store ✅\n\n1. Automatic backups\n2. Back up before every big change\n3. Know how to restore\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "caption_reel": "Safety habit #1 for every Shopify store: automatic backups ✅\n\nLink in bio 👆\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "id": "s18",
+ "font": "archivo",
+ "music": [
+  "house",
+  126
+ ],
+ "palette": "bold"
+}

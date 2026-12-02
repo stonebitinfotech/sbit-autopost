@@ -1,0 +1,98 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Built custom content with metaobjects? Is it backed up?",
+   {
+    "lines": [
+     "METAOBJECTS",
+     "BACKED UP?"
+    ],
+    "accent": 1,
+    "emoji": "🧩"
+   }
+  ],
+  [
+   "big",
+   "FAQs, size guides, lookbooks. Hours of work, stored as metaobjects.",
+   {
+    "lines": [
+     "HOURS OF WORK",
+     "IN METAOBJECTS"
+    ],
+    "accent": 1,
+    "emoji": "⏳"
+   }
+  ],
+  [
+   "question",
+   "Most backup apps skip them completely.",
+   {}
+  ],
+  [
+   "brand",
+   "Sbit backs them up.",
+   {
+    "tag": "Metaobjects and metafields included."
+   }
+  ],
+  [
+   "slam",
+   "Metaobjects. Metafields. Files. Pages. Menus. Redirects.",
+   {
+    "words": [
+     "METAOBJECTS",
+     "METAFIELDS",
+     "FILES",
+     "PAGES",
+     "MENUS",
+     "REDIRECTS"
+    ],
+    "start": 6
+   }
+  ],
+  [
+   "count25",
+   "Twenty-five data types in total.",
+   {}
+  ],
+  [
+   "restore",
+   "Lose an entry? Restore it from any backup.",
+   {
+    "click": true
+   }
+  ],
+  [
+   "three",
+   "Build more. Worry less. Lose nothing.",
+   {
+    "items": [
+     "BUILD MORE.",
+     "WORRY LESS.",
+     "LOSE NOTHING."
+    ]
+   }
+  ],
+  [
+   "cta",
+   "Protect your custom content. Sbit, free on the Shopify App Store.",
+   {
+    "head": "PROTECT IT."
+   }
+  ]
+ ],
+ "reel_pick": [
+  2,
+  4
+ ],
+ "caption_video": "Built custom content with metaobjects? Back it up 🧩\n\nFAQs, size guides, lookbooks: Sbit backs up metaobjects and metafields, plus 23 more data types.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup",
+ "caption_reel": "Metaobjects backed up? Most apps skip them 🧩\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup",
+ "id": "s12",
+ "font": "mont",
+ "music": [
+  "lofi",
+  84
+ ],
+ "palette": "night"
+}

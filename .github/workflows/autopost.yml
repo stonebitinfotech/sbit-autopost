@@ -1,0 +1,94 @@
+name: Instagram auto-post
+
+on:
+  schedule:
+    - cron: "23 6 * * *"    # 11:53 AM IST: make today's videos if needed, publish site, post the 60s video
+    - cron: "53 13 * * *"   # 7:23 PM IST: post the 15s reel
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "video = make + publish + post video; reel = post reel"
+        type: choice
+        options: [video, reel]
+        default: video
+      dry_run:
+        description: "Make and publish, but don't post to Instagram"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+    env:
+      SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot || (github.event.schedule == '23 6 * * *' && 'video' || 'reel') }}
+      DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '--dry-run' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # ---------- noon run: make videos + publish the site ----------
+      - name: Install tools
+        if: env.SLOT == 'video'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy pillow soundfile kokoro-onnx
+      - name: Voice model (cached)
+        if: env.SLOT == 'video'
+        uses: actions/cache@v4
+        with:
+          path: ~/kokoro
+          key: kokoro-v1.0
+      - name: Download voice model if missing
+        if: env.SLOT == 'video'
+        run: |
+          mkdir -p ~/kokoro; cd ~/kokoro
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -f kokoro-v1.0.onnx ] || curl -sSL -o kokoro-v1.0.onnx $B/kokoro-v1.0.onnx
+          [ -f voices-v1.0.bin ] || curl -sSL -o voices-v1.0.bin $B/voices-v1.0.bin
+      - name: Make today's videos (only when the queue needs them)
+        if: env.SLOT == 'video'
+        env:
+          KOKORO_DIR: /home/runner/kokoro
+        run: python studio/ensure.py
+      - name: Build site
+        if: env.SLOT == 'video'
+        run: |
+          mkdir -p _site && cp -r videos _site/
+          [ -d gen ] && cp -r gen _site/ || true
+          echo '<!doctype html><title>Sbit videos</title><p>Sbit video host.</p>' > _site/index.html
+      - uses: actions/upload-pages-artifact@v3
+        if: env.SLOT == 'video'
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        if: env.SLOT == 'video'
+
+      # ---------- post ----------
+      - name: Post to Instagram
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          PAGES_BASE: ${{ vars.PAGES_BASE }}
+          REPEAT: ${{ vars.REPEAT }}
+        run: python autopost.py --slot $SLOT $DRY
+      - name: Save queue and log
+        run: |
+          git config user.name "sbit-autopost"
+          git config user.email "actions@users.noreply.github.com"
+          git add queue.json posted.json
+          git diff --cached --quiet || git commit -m "Auto-post $SLOT $(date -u +%F)"
+          git pull --rebase && git push

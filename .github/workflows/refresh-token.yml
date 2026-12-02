@@ -1,0 +1,23 @@
+name: Refresh Instagram token
+
+# Instagram long-lived tokens expire after 60 days. This renews it every week.
+on:
+  schedule:
+    - cron: "11 3 * * 1"   # Mondays
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh and save token
+        env:
+          OLD: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          RES=$(curl -s "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$OLD")
+          NEW=$(echo "$RES" | python3 -c "import sys,json; print(json.load(sys.stdin).get('access_token',''))")
+          if [ -z "$NEW" ]; then echo "Refresh failed: $RES" | sed "s/$OLD/***/g"; exit 1; fi
+          echo "::add-mask::$NEW"
+          gh secret set IG_TOKEN --body "$NEW" --repo "${{ github.repository }}"
+          echo "Token refreshed ✅"

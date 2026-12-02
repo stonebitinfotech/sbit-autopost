@@ -1,0 +1,90 @@
+{
+ "beats": [
+  [
+   "hook",
+   "About to delete old products? Back them up first.",
+   {
+    "lines": [
+     "Deleting old",
+     "products?"
+    ],
+    "emoji": "🗑️"
+   }
+  ],
+  [
+   "big",
+   "Today they're old stock. Next season, you might want them back.",
+   {
+    "lines": [
+     "Old stock today.",
+     "Best seller later?"
+    ],
+    "accent": 1,
+    "emoji": "🔄"
+   }
+  ],
+  [
+   "brand",
+   "Sbit keeps a copy.",
+   {
+    "tag": "Delete with a safety net."
+   }
+  ],
+  [
+   "export",
+   "Export your store in one click before the clean-up.",
+   {}
+  ],
+  [
+   "history",
+   "The backup stays in your history.",
+   {}
+  ],
+  [
+   "restore",
+   "Want a product back? Tick products and restore.",
+   {
+    "click": true
+   }
+  ],
+  [
+   "counter",
+   "Bring back one, or hundreds.",
+   {
+    "target": 120,
+    "label": "products back"
+   }
+  ],
+  [
+   "three",
+   "Clean up. Stay safe. Bring it back anytime.",
+   {
+    "items": [
+     "Clean up.",
+     "Stay safe.",
+     "Undo anytime."
+    ]
+   }
+  ],
+  [
+   "cta",
+   "Clean up with a safety net. Get Sbit free.",
+   {
+    "head": "Back up first."
+   }
+  ]
+ ],
+ "reel_pick": [
+  1,
+  5
+ ],
+ "caption_video": "About to delete old products? Back them up first 🗑️\n\nSbit keeps a copy, so you can bring products back next season with a few clicks.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup",
+ "caption_reel": "Delete old products with a safety net 🗑️\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup",
+ "id": "s13",
+ "font": "archivo",
+ "music": [
+  "house",
+  126
+ ],
+ "palette": "bold"
+}

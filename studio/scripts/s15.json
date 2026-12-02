@@ -1,0 +1,94 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Would you hand your store data to an app you don't trust?",
+   {
+    "lines": [
+     "Who can see",
+     "your store",
+     "data?"
+    ],
+    "accent": 2,
+    "emoji": "🔐"
+   }
+  ],
+  [
+   "question",
+   "Most apps never tell you.",
+   {}
+  ],
+  [
+   "brand",
+   "Sbit shows you, step by step.",
+   {
+    "tag": "Security, step by step."
+   }
+  ],
+  [
+   "terminal",
+   "Your backup is packed,",
+   {
+    "upto": 1
+   }
+  ],
+  [
+   "terminal",
+   "encrypted with A E S two fifty-six,",
+   {
+    "upto": 2,
+    "hi": "AES-256"
+   }
+  ],
+  [
+   "terminal",
+   "and uploaded over HTTPS.",
+   {
+    "upto": 3,
+    "hi": "HTTPS"
+   }
+  ],
+  [
+   "badges",
+   "Only your store can access it. And you can delete it anytime.",
+   {
+    "items": [
+     "Only your store",
+     "Delete anytime"
+    ]
+   }
+  ],
+  [
+   "big",
+   "Your data stays your business.",
+   {
+    "lines": [
+     "Your data.",
+     "Your business."
+    ],
+    "accent": 1,
+    "emoji": "💼"
+   }
+  ],
+  [
+   "cta",
+   "Back up safely. Sbit, free on the Shopify App Store.",
+   {
+    "head": "Protected."
+   }
+  ]
+ ],
+ "reel_pick": [
+  4,
+  6
+ ],
+ "caption_video": "Who can see your store data? 🔐\n\nSbit encrypts every backup with AES-256, uploads over HTTPS, and only your store can access it. Delete anytime.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "caption_reel": "AES-256 encrypted backups, only your store can open them 🔐\n\nLink in bio 👆\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "id": "s15",
+ "font": "fira",
+ "music": [
+  "synthwave",
+  100
+ ],
+ "palette": "tech"
+}

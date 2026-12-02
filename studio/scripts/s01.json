@@ -1,0 +1,113 @@
+{
+ "beats": [
+  [
+   "hook",
+   "You updated your theme. Now your homepage is broken.",
+   {
+    "lines": [
+     "THEME UPDATE",
+     "BROKE MY",
+     "HOMEPAGE"
+    ],
+    "accent": 2,
+    "emoji": "🫠",
+    "glitch": true
+   }
+  ],
+  [
+   "big",
+   "Sections gone. Settings reset. Customers are already landing on it.",
+   {
+    "lines": [
+     "SECTIONS GONE.",
+     "SETTINGS RESET."
+    ],
+    "accent": 1,
+    "emoji": "😵",
+    "shake": true
+   }
+  ],
+  [
+   "undo",
+   "And there's no undo button for that.",
+   {}
+  ],
+  [
+   "brand",
+   "Unless you have Sbit.",
+   {
+    "tag": "Back up everything. Restore anytime."
+   }
+  ],
+  [
+   "zip",
+   "Sbit backs up your themes along with twenty-four other types of store data.",
+   {}
+  ],
+  [
+   "history",
+   "Open yesterday's backup, from before the update.",
+   {}
+  ],
+  [
+   "restore",
+   "Pick only what you need, and restore it.",
+   {
+    "click": true
+   }
+  ],
+  [
+   "restore_keep",
+   "Everything else in your store stays exactly as it is.",
+   {}
+  ],
+  [
+   "three",
+   "Theme back. Sales back. Stress gone.",
+   {
+    "items": [
+     "THEME BACK.",
+     "SALES BACK.",
+     "STRESS GONE."
+    ]
+   }
+  ],
+  [
+   "notifs",
+   "Turn on automatic backups, and you always have yesterday's version ready.",
+   {}
+  ],
+  [
+   "big",
+   "Next time, update without the fear.",
+   {
+    "lines": [
+     "UPDATE",
+     "WITHOUT FEAR."
+    ],
+    "accent": 1,
+    "emoji": "😎"
+   }
+  ],
+  [
+   "cta",
+   "Get Sbit free on the Shopify App Store. Link in bio.",
+   {
+    "head": "BACK UP FIRST."
+   }
+  ]
+ ],
+ "reel_pick": [
+  1,
+  5
+ ],
+ "caption_video": "Updated your theme and broke your homepage? 🫠\n\nSbit backs up your themes with 24 other data types, so you can bring back yesterday's version in a few clicks.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup",
+ "caption_reel": "Theme update broke your store? Bring back yesterday's version 🫠\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup",
+ "id": "s01",
+ "font": "anton",
+ "music": [
+  "trap",
+  140
+ ],
+ "palette": "dark"
+}

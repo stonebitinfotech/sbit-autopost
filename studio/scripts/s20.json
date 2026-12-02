@@ -1,0 +1,94 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Rebranding? Start a fresh store without starting from zero.",
+   {
+    "lines": [
+     "Rebranding?"
+    ],
+    "italic": "don't start from zero",
+    "emoji": "✨"
+   }
+  ],
+  [
+   "big",
+   "New name, new look. Same products and content.",
+   {
+    "lines": [
+     "New look.",
+     "Same products."
+    ],
+    "accent": 1,
+    "emoji": "🎨"
+   }
+  ],
+  [
+   "brand",
+   "Sbit moves it all.",
+   {
+    "tag": "Copy your store in minutes."
+   }
+  ],
+  [
+   "export",
+   "Export your current store.",
+   {}
+  ],
+  [
+   "upload",
+   "Upload the ZIP to your new store.",
+   {}
+  ],
+  [
+   "chips",
+   "Choose what to bring: products, collections, pages, files.",
+   {
+    "items": [
+     "Products",
+     "Collections",
+     "Pages",
+     "Files",
+     "Menus",
+     "Metafields"
+    ]
+   }
+  ],
+  [
+   "stores",
+   "Your new brand is ready to launch in minutes.",
+   {}
+  ],
+  [
+   "three",
+   "New brand. Same catalog. Zero rebuild.",
+   {
+    "items": [
+     "New brand.",
+     "Same catalog.",
+     "Zero rebuild."
+    ]
+   }
+  ],
+  [
+   "cta",
+   "Rebrand faster with Sbit. Free on the Shopify App Store.",
+   {
+    "head": "Launch faster."
+   }
+  ]
+ ],
+ "reel_pick": [
+  3,
+  4
+ ],
+ "caption_video": "Rebranding? Don't rebuild your store from zero ✨\n\nExport your current store with Sbit, upload it to the new one, and choose what to bring.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup",
+ "caption_reel": "Rebrand without rebuilding your store ✨\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup",
+ "id": "s20",
+ "font": "fira",
+ "music": [
+  "synthwave",
+  100
+ ],
+ "palette": "tech"
+}

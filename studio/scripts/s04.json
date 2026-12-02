@@ -1,0 +1,98 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Someone bulk-edited your prices. Everything is now one rupee.",
+   {
+    "lines": [
+     "Every price",
+     "is now ₹1"
+    ],
+    "italic": "and orders are coming in",
+    "emoji": "😱"
+   }
+  ],
+  [
+   "big",
+   "A typo in a bulk edit can change hundreds of products at once.",
+   {
+    "lines": [
+     "One typo.",
+     "Hundreds of products."
+    ],
+    "accent": 1,
+    "emoji": "⌨️"
+   }
+  ],
+  [
+   "undo",
+   "Shopify can't undo it for you.",
+   {}
+  ],
+  [
+   "brand",
+   "Sbit can.",
+   {
+    "tag": "Restore products in a few clicks."
+   }
+  ],
+  [
+   "history",
+   "Open the backup from before the edit.",
+   {}
+  ],
+  [
+   "restore",
+   "Tick products, leave orders unticked.",
+   {
+    "click": false
+   }
+  ],
+  [
+   "restore_keep",
+   "So the orders you already got stay safe.",
+   {}
+  ],
+  [
+   "restore",
+   "Then restore.",
+   {
+    "click": true,
+    "fast": true
+   }
+  ],
+  [
+   "counter",
+   "Every price, back to what it was.",
+   {
+    "target": 300,
+    "label": "prices fixed"
+   }
+  ],
+  [
+   "notifs",
+   "With automatic backups, there's always a recent copy.",
+   {}
+  ],
+  [
+   "cta",
+   "Get Sbit free on the Shopify App Store. Link in bio.",
+   {
+    "head": "Fix it fast."
+   }
+  ]
+ ],
+ "reel_pick": [
+  2,
+  8
+ ],
+ "caption_video": "Bulk edit gone wrong? 😱\n\nShopify can't undo it. Sbit restores your products from a backup, and the orders you already got stay safe.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup",
+ "caption_reel": "Wrong bulk price edit? Restore every price from a backup 😱\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup",
+ "id": "s04",
+ "font": "poppins",
+ "music": [
+  "pop",
+  112
+ ],
+ "palette": "fresh"
+}

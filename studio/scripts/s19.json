@@ -1,0 +1,88 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Your CSV import just overwrote every product description.",
+   {
+    "lines": [
+     "CSV IMPORT",
+     "OVERWROTE",
+     "EVERYTHING"
+    ],
+    "accent": 2,
+    "emoji": "📄",
+    "glitch": true
+   }
+  ],
+  [
+   "big",
+   "Months of copywriting. Replaced in seconds.",
+   {
+    "lines": [
+     "MONTHS OF WORK.",
+     "GONE IN SECONDS."
+    ],
+    "accent": 1,
+    "emoji": "😩",
+    "shake": true
+   }
+  ],
+  [
+   "hours",
+   "Rewriting it all by hand? That's days of work.",
+   {}
+  ],
+  [
+   "brand",
+   "Or restore it with Sbit.",
+   {
+    "tag": "Restore anytime."
+   }
+  ],
+  [
+   "history",
+   "Open the backup from before the import.",
+   {}
+  ],
+  [
+   "restore",
+   "Tick products, and restore.",
+   {
+    "click": true
+   }
+  ],
+  [
+   "counter",
+   "Every description, back.",
+   {
+    "target": 250,
+    "label": "descriptions back"
+   }
+  ],
+  [
+   "notifs",
+   "Automatic backups mean there's always a copy from last night.",
+   {}
+  ],
+  [
+   "cta",
+   "Never lose your work again. Sbit, free. Link in bio.",
+   {
+    "head": "UNDO IMPORTS."
+   }
+  ]
+ ],
+ "reel_pick": [
+  1,
+  5
+ ],
+ "caption_video": "CSV import overwrote your product descriptions? 📄\n\nRestore them from last night's backup with Sbit, in a few clicks.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup",
+ "caption_reel": "Bad CSV import? Restore every description 📄\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup",
+ "id": "s19",
+ "font": "poppins",
+ "music": [
+  "pop",
+  112
+ ],
+ "palette": "fresh"
+}

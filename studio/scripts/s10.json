@@ -1,0 +1,89 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Your accountant wants every order since day one.",
+   {
+    "lines": [
+     "EVERY ORDER",
+     "SINCE",
+     "DAY ONE?"
+    ],
+    "accent": 2,
+    "emoji": "🧾"
+   }
+  ],
+  [
+   "timeline",
+   "Many backup tools only reach the last sixty days of orders. Sbit backs up your full order history.",
+   {}
+  ],
+  [
+   "brand",
+   "Sbit backs up all of it.",
+   {
+    "tag": "Full order history included."
+   }
+  ],
+  [
+   "chips",
+   "Orders, customers, products, and more, in one place.",
+   {
+    "items": [
+     "Orders",
+     "Customers",
+     "Products",
+     "Collections",
+     "Pages",
+     "Files"
+    ]
+   }
+  ],
+  [
+   "export",
+   "Export it all in one click.",
+   {}
+  ],
+  [
+   "zip",
+   "Everything lands in one secure ZIP you can download.",
+   {}
+  ],
+  [
+   "schedule",
+   "Set it to run every month, so records are always current.",
+   {}
+  ],
+  [
+   "three",
+   "Tax season? Audit? Store sale? Ready.",
+   {
+    "items": [
+     "TAX SEASON?",
+     "AUDIT?",
+     "READY."
+    ]
+   }
+  ],
+  [
+   "cta",
+   "Keep every order safe. Sbit, free on the Shopify App Store.",
+   {
+    "head": "KEEP EVERY ORDER."
+   }
+  ]
+ ],
+ "reel_pick": [
+  1,
+  4
+ ],
+ "caption_video": "Need every order since day one? 🧾\n\nSbit backs up your full order history, not just recent orders, along with customers, products and more.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "caption_reel": "Every order since day one, backed up 🧾\n\nLink in bio 👆\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "id": "s10",
+ "font": "fira",
+ "music": [
+  "synthwave",
+  100
+ ],
+ "palette": "tech"
+}

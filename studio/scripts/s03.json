@@ -1,0 +1,108 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Before your biggest sale of the year, do this one thing.",
+   {
+    "lines": [
+     "BEFORE YOUR",
+     "BIG SALE",
+     "DO THIS"
+    ],
+    "accent": 2,
+    "emoji": "🛍️"
+   }
+  ],
+  [
+   "big",
+   "Sale week means bulk price edits, new collections, theme tweaks.",
+   {
+    "lines": [
+     "BULK EDITS.",
+     "NEW THEMES."
+    ],
+    "accent": 1,
+    "emoji": "⚡"
+   }
+  ],
+  [
+   "big",
+   "One wrong edit can wipe out your best sellers in seconds.",
+   {
+    "lines": [
+     "ONE WRONG EDIT",
+     "= LOST SALES"
+    ],
+    "accent": 1,
+    "emoji": "💸",
+    "shake": true
+   }
+  ],
+  [
+   "brand",
+   "So back up first, with Sbit.",
+   {
+    "tag": "Back up everything. Restore anytime."
+   }
+  ],
+  [
+   "export",
+   "One click exports your whole store.",
+   {}
+  ],
+  [
+   "count25",
+   "Twenty-five types of data, from products to themes to redirects.",
+   {}
+  ],
+  [
+   "notifs",
+   "Then switch on daily backups for the whole sale week.",
+   {}
+  ],
+  [
+   "history",
+   "If an edit goes wrong, open the backup from that morning.",
+   {}
+  ],
+  [
+   "restore",
+   "Restore just the prices or products you broke.",
+   {
+    "click": true,
+    "fast": true
+   }
+  ],
+  [
+   "three",
+   "Sell more. Stress less. Lose nothing.",
+   {
+    "items": [
+     "SELL MORE.",
+     "STRESS LESS.",
+     "LOSE NOTHING."
+    ]
+   }
+  ],
+  [
+   "cta",
+   "Prep your store today. Sbit is free on the Shopify App Store.",
+   {
+    "head": "BACK UP FIRST."
+   }
+  ]
+ ],
+ "reel_pick": [
+  2,
+  4
+ ],
+ "caption_video": "Big sale coming? Back up before you bulk edit 🛍️\n\nOne wrong edit can wipe out your best sellers. Sbit exports your whole store in one click and restores only what broke.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "caption_reel": "Before your biggest sale, back up your store 🛍️\n\nLink in bio 👆\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "id": "s03",
+ "font": "archivo",
+ "music": [
+  "house",
+  126
+ ],
+ "palette": "bold"
+}

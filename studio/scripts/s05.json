@@ -1,0 +1,99 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Does Shopify back up your products for you?",
+   {
+    "lines": [
+     "Does Shopify",
+     "back up your",
+     "products?"
+    ],
+    "accent": 2,
+    "emoji": "🤔"
+   }
+  ],
+  [
+   "big",
+   "Shopify keeps the platform running. Your own mistakes are on you.",
+   {
+    "lines": [
+     "Your mistakes",
+     "are on you."
+    ],
+    "accent": 1,
+    "emoji": "😬"
+   }
+  ],
+  [
+   "three",
+   "A bad import. A deleted collection. A broken theme.",
+   {
+    "items": [
+     "Bad import.",
+     "Deleted collection.",
+     "Broken theme."
+    ]
+   }
+  ],
+  [
+   "undo",
+   "None of these come with an undo button.",
+   {}
+  ],
+  [
+   "brand",
+   "That's why store owners use Sbit.",
+   {
+    "tag": "Your store's safety net."
+   }
+  ],
+  [
+   "zip",
+   "It saves twenty-five types of store data into one secure ZIP.",
+   {}
+  ],
+  [
+   "schedule",
+   "On a schedule you choose. Daily, weekly or monthly.",
+   {}
+  ],
+  [
+   "history",
+   "Every backup sits in your history.",
+   {}
+  ],
+  [
+   "restore",
+   "And you restore only what you need.",
+   {
+    "click": true
+   }
+  ],
+  [
+   "pricing",
+   "Start on the free plan. Upgrade when you grow.",
+   {}
+  ],
+  [
+   "cta",
+   "Add your safety net. Sbit, free on the Shopify App Store.",
+   {
+    "head": "Get a safety net."
+   }
+  ]
+ ],
+ "reel_pick": [
+  2,
+  3
+ ],
+ "caption_video": "Shopify can't undo your own mistakes 🤔\n\nA bad import, a deleted collection, a broken theme. Sbit keeps backups of 25 data types so you can restore what you need.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "caption_reel": "Shopify can't undo your mistakes. Sbit can 🤔\n\nLink in bio 👆\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "id": "s05",
+ "font": "fira",
+ "music": [
+  "synthwave",
+  100
+ ],
+ "palette": "tech"
+}

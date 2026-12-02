@@ -1,0 +1,95 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Opening a wholesale store next to your retail one?",
+   {
+    "lines": [
+     "RETAIL +",
+     "WHOLESALE?"
+    ],
+    "accent": 1,
+    "emoji": "📦"
+   }
+  ],
+  [
+   "big",
+   "Same products, different store. Don't rebuild it.",
+   {
+    "lines": [
+     "SAME PRODUCTS.",
+     "DON'T REBUILD."
+    ],
+    "accent": 1,
+    "emoji": "🙅"
+   }
+  ],
+  [
+   "brand",
+   "Clone it with Sbit.",
+   {
+    "tag": "Copy your store in minutes."
+   }
+  ],
+  [
+   "export",
+   "Export your retail store.",
+   {}
+  ],
+  [
+   "upload",
+   "Upload the ZIP to your wholesale store.",
+   {}
+  ],
+  [
+   "chips",
+   "Choose what to copy. Products, collections, pages, menus.",
+   {
+    "items": [
+     "Products",
+     "Collections",
+     "Pages",
+     "Menus",
+     "Files",
+     "Metafields"
+    ]
+   }
+  ],
+  [
+   "stores",
+   "Set up in minutes, not days.",
+   {}
+  ],
+  [
+   "three",
+   "Then just change your prices and go.",
+   {
+    "items": [
+     "COPY.",
+     "ADJUST PRICES.",
+     "LAUNCH."
+    ]
+   }
+  ],
+  [
+   "cta",
+   "Launch wholesale faster. Sbit, free on the Shopify App Store.",
+   {
+    "head": "LAUNCH FASTER."
+   }
+  ]
+ ],
+ "reel_pick": [
+  3,
+  4
+ ],
+ "caption_video": "Opening a wholesale store next to your retail one? 📦\n\nExport your retail store, upload the ZIP, choose what to copy, then just adjust prices.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup",
+ "caption_reel": "Clone your retail store into a wholesale store 📦\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup",
+ "id": "s14",
+ "font": "poppins",
+ "music": [
+  "pop",
+  112
+ ],
+ "palette": "fresh"
+}

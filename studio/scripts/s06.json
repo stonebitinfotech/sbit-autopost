@@ -1,0 +1,87 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Launching a store for a new country?",
+   {
+    "lines": [
+     "LAUNCHING IN",
+     "A NEW",
+     "COUNTRY?"
+    ],
+    "accent": 2,
+    "emoji": "🌍"
+   }
+  ],
+  [
+   "hours",
+   "Copying products, pages and menus by hand can take days.",
+   {}
+  ],
+  [
+   "brand",
+   "Sbit copies it for you.",
+   {
+    "tag": "Copy your store in minutes."
+   }
+  ],
+  [
+   "export",
+   "Export your main store in one click.",
+   {}
+  ],
+  [
+   "upload",
+   "Upload the ZIP to your new store.",
+   {}
+  ],
+  [
+   "restore",
+   "Pick what to bring over: products, collections, pages.",
+   {
+    "click": true
+   }
+  ],
+  [
+   "stores",
+   "And your new store is ready in minutes.",
+   {}
+  ],
+  [
+   "usecases",
+   "Perfect for new markets, wholesale, or a fresh rebrand.",
+   {}
+  ],
+  [
+   "three",
+   "No copy-paste. No CSV. No developer.",
+   {
+    "items": [
+     "NO COPY-PASTE.",
+     "NO CSV.",
+     "NO DEVELOPER."
+    ]
+   }
+  ],
+  [
+   "cta",
+   "Go global faster. Sbit, free on the Shopify App Store.",
+   {
+    "head": "GO GLOBAL."
+   }
+  ]
+ ],
+ "reel_pick": [
+  3,
+  4
+ ],
+ "caption_video": "Launching a store for a new country? 🌍\n\nExport your main store, upload the ZIP to the new one, and pick what to bring over. Ready in minutes, no CSV mess.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup",
+ "caption_reel": "New country, new store. Copy everything in minutes 🌍\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup",
+ "id": "s06",
+ "font": "anton",
+ "music": [
+  "trap",
+  140
+ ],
+ "palette": "dark"
+}

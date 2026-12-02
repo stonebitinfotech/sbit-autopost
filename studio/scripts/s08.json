@@ -1,0 +1,96 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Freelancers, back up your client's store before you touch it.",
+   {
+    "lines": [
+     "FREELANCERS",
+     "READ THIS",
+     "FIRST"
+    ],
+    "accent": 2,
+    "emoji": "💻"
+   }
+  ],
+  [
+   "big",
+   "One wrong script on a client store, and it's your reputation on the line.",
+   {
+    "lines": [
+     "THEIR STORE.",
+     "YOUR REPUTATION."
+    ],
+    "accent": 1,
+    "emoji": "😰"
+   }
+  ],
+  [
+   "brand",
+   "Sbit is your undo button.",
+   {
+    "tag": "Back up before every change."
+   }
+  ],
+  [
+   "export",
+   "Take a full backup before you start.",
+   {}
+  ],
+  [
+   "terminal",
+   "Twenty-five data types, encrypted, in one ZIP.",
+   {
+    "upto": 4
+   }
+  ],
+  [
+   "history",
+   "If something breaks, you have the before version.",
+   {}
+  ],
+  [
+   "restore",
+   "Restore only what you touched.",
+   {
+    "click": true
+   }
+  ],
+  [
+   "restore_keep",
+   "And the client's live orders stay safe.",
+   {}
+  ],
+  [
+   "three",
+   "Work faster. Break nothing. Keep clients.",
+   {
+    "items": [
+     "WORK FASTER.",
+     "BREAK NOTHING.",
+     "KEEP CLIENTS."
+    ]
+   }
+  ],
+  [
+   "cta",
+   "Add Sbit to every client store. It's free to start.",
+   {
+    "head": "BACK UP FIRST."
+   }
+  ]
+ ],
+ "reel_pick": [
+  1,
+  3
+ ],
+ "caption_video": "Freelancers and agencies: back up before you touch a client's store 💻\n\nSbit gives you a full before-version of 25 data types, and you restore only what you changed.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup",
+ "caption_reel": "Freelancers: back up before you touch a client store 💻\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup",
+ "id": "s08",
+ "font": "archivo",
+ "music": [
+  "house",
+  126
+ ],
+ "palette": "bold"
+}

@@ -1,0 +1,84 @@
+{
+ "beats": [
+  [
+   "hook",
+   "Is a backup app worth paying for? Start free and see.",
+   {
+    "lines": [
+     "Free or Pro?"
+    ],
+    "emoji": "💰"
+   }
+  ],
+  [
+   "pricing",
+   "Sbit's free plan gives you a gigabyte of storage and monthly automatic backups.",
+   {}
+  ],
+  [
+   "count25",
+   "And every backup still covers all twenty-five data types.",
+   {}
+  ],
+  [
+   "big",
+   "Pro is for busy stores. Daily backups and unlimited storage.",
+   {
+    "lines": [
+     "Pro = daily",
+     "+ unlimited"
+    ],
+    "accent": 1,
+    "emoji": "🚀"
+   }
+  ],
+  [
+   "notifs",
+   "A fresh backup every single day.",
+   {}
+  ],
+  [
+   "stores",
+   "Pro also lets you copy your store to another store.",
+   {}
+  ],
+  [
+   "three",
+   "Small store? Free. Growing fast? Pro.",
+   {
+    "items": [
+     "Small? Free.",
+     "Growing? Pro.",
+     "Both: safe."
+    ]
+   }
+  ],
+  [
+   "brand",
+   "Either way, your store is protected.",
+   {
+    "tag": "Start free today."
+   }
+  ],
+  [
+   "cta",
+   "Try Sbit free on the Shopify App Store. Link in bio.",
+   {
+    "head": "Start free."
+   }
+  ]
+ ],
+ "reel_pick": [
+  1,
+  3
+ ],
+ "caption_video": "Free or Pro? 💰\n\nFree: 1 GB storage, monthly auto backups, all 25 data types.\nPro ($14.99/mo): daily backups, unlimited storage, copy to another store.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "caption_reel": "Start free: monthly auto backups of all 25 data types 💰\n\nLink in bio 👆\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup",
+ "id": "s16",
+ "font": "anton",
+ "music": [
+  "trap",
+  140
+ ],
+ "palette": "dark"
+}

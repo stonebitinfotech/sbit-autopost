@@ -1,0 +1,88 @@
+{
+ "beats": [
+  [
+   "hook",
+   "What happens to your store at two in the morning?",
+   {
+    "lines": [
+     "What happens",
+     "at 2 AM?"
+    ],
+    "emoji": "🌙",
+    "night": true
+   }
+  ],
+  [
+   "big",
+   "If you use Sbit, it quietly backs itself up.",
+   {
+    "lines": [
+     "It backs",
+     "itself up."
+    ],
+    "accent": 1,
+    "emoji": "💤"
+   }
+  ],
+  [
+   "toggle",
+   "You turn on automatic backups once.",
+   {}
+  ],
+  [
+   "schedule",
+   "Pick daily, weekly or monthly, and the time.",
+   {}
+  ],
+  [
+   "notifs",
+   "Then every night, a fresh copy is saved.",
+   {}
+  ],
+  [
+   "zip",
+   "Every copy holds all twenty-five types of store data.",
+   {}
+  ],
+  [
+   "history",
+   "Wake up, and the backup is already in your history.",
+   {}
+  ],
+  [
+   "badges",
+   "Encrypted, and only your store can access it.",
+   {
+    "items": [
+     "AES-256 encrypted",
+     "Only your store"
+    ]
+   }
+  ],
+  [
+   "pricing",
+   "Monthly backups are free. Daily backups come with Pro.",
+   {}
+  ],
+  [
+   "cta",
+   "Let your store back itself up. Get Sbit free.",
+   {
+    "head": "Sleep easy."
+   }
+  ]
+ ],
+ "reel_pick": [
+  2,
+  4
+ ],
+ "caption_video": "What happens to your store at 2 AM? 🌙\n\nWith Sbit, it quietly backs itself up. Set the schedule once, and wake up to a fresh backup.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup",
+ "caption_reel": "At 2 AM your store backs itself up 🌙\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup",
+ "id": "s11",
+ "font": "anton",
+ "music": [
+  "trap",
+  140
+ ],
+ "palette": "dark"
+}
