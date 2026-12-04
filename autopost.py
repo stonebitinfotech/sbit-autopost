@@ -8,13 +8,16 @@ Stdlib only, no pip install needed.
 import argparse, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
-GRAPH = os.environ.get("IG_GRAPH", "https://graph.instagram.com/v25.0")
+# Instagram-login tokens (IG...) use graph.instagram.com; Facebook / Business
+# System User tokens (EAA...) use graph.facebook.com. Same endpoints on both.
+_DEFAULT_HOST = "graph.facebook.com" if os.environ.get("IG_TOKEN", "").strip().startswith("EAA") else "graph.instagram.com"
+GRAPH = os.environ.get("IG_GRAPH") or f"https://{_DEFAULT_HOST}/v25.0"
 HERE = os.path.dirname(os.path.abspath(__file__))
 QUEUE, POSTED = os.path.join(HERE, "queue.json"), os.path.join(HERE, "posted.json")
 
 
 def api(method, path, **params):
-    params["access_token"] = os.environ["IG_TOKEN"]
+    params["access_token"] = os.environ["IG_TOKEN"].strip()
     data = urllib.parse.urlencode(params).encode()
     url = f"{GRAPH}/{path}"
     if method == "GET":

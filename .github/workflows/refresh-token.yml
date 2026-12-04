@@ -15,6 +15,13 @@ jobs:
           OLD: ${{ secrets.IG_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
+          OLD=$(echo "$OLD" | tr -d '[:space:]')
+          if [[ "$OLD" == EAA* ]]; then
+            # Facebook / Business System User token: no ig_refresh_token. Just check it still works.
+            RES=$(curl -s "https://graph.facebook.com/v25.0/me?fields=id,name&access_token=$OLD")
+            if echo "$RES" | grep -q '"id"'; then echo "System User token works ✅ (renew it in Business Settings if it was set to expire)"; exit 0; fi
+            echo "Token check failed: $RES" | sed "s/$OLD/***/g"; exit 1
+          fi
           RES=$(curl -s "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$OLD")
           NEW=$(echo "$RES" | python3 -c "import sys,json; print(json.load(sys.stdin).get('access_token',''))")
           if [ -z "$NEW" ]; then echo "Refresh failed: $RES" | sed "s/$OLD/***/g"; exit 1; fi
