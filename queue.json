@@ -70,5 +70,12 @@
   "slot": "video",
   "file": "videos/Sbit-Promo-Vertical.mp4",
   "caption": "One app to protect your whole Shopify store 🧡\n\n✅ 25 data types backed up\n✅ Auto backups on your schedule\n✅ Restore only what you need\n✅ Move everything to a new store\n\nFree on the Shopify App Store, link in bio 👆\n\n#shopify #shopifyapp #ecommerce #shopifytips #storebackup"
+ },
+ {
+  "id": "s01-reel",
+  "slot": "reel",
+  "file": "gen/s01-reel.mp4",
+  "script": "s01",
+  "caption": "Theme update broke your store? Bring back yesterday's version 🫠\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup"
  }
 ]
