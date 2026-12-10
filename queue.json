@@ -77,5 +77,12 @@
   "file": "gen/s01-reel.mp4",
   "script": "s01",
   "caption": "Theme update broke your store? Bring back yesterday's version 🫠\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup"
+ },
+ {
+  "id": "s02-reel",
+  "slot": "reel",
+  "file": "gen/s02-reel.mp4",
+  "script": "s02",
+  "caption": "Most backup apps don't save metafields. Sbit does 📦\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup"
  }
 ]
