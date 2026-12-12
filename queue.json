@@ -84,5 +84,12 @@
   "file": "gen/s02-reel.mp4",
   "script": "s02",
   "caption": "Most backup apps don't save metafields. Sbit does 📦\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup"
+ },
+ {
+  "id": "s03-reel",
+  "slot": "reel",
+  "file": "gen/s03-reel.mp4",
+  "script": "s03",
+  "caption": "Before your biggest sale, back up your store 🛍️\n\nLink in bio 👆\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
  }
 ]
