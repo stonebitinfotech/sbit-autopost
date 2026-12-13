@@ -91,5 +91,19 @@
   "file": "gen/s03-reel.mp4",
   "script": "s03",
   "caption": "Before your biggest sale, back up your store 🛍️\n\nLink in bio 👆\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
+ },
+ {
+  "id": "s01-video",
+  "slot": "video",
+  "file": "gen/s01-video.mp4",
+  "script": "s01",
+  "caption": "Updated your theme and broke your homepage? 🫠\n\nSbit backs up your themes with 24 other data types, so you can bring back yesterday's version in a few clicks.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup"
+ },
+ {
+  "id": "s04-reel",
+  "slot": "reel",
+  "file": "gen/s04-reel.mp4",
+  "script": "s04",
+  "caption": "Wrong bulk price edit? Restore every price from a backup 😱\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup"
  }
 ]
