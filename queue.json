@@ -105,5 +105,12 @@
   "file": "gen/s04-reel.mp4",
   "script": "s04",
   "caption": "Wrong bulk price edit? Restore every price from a backup 😱\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup"
+ },
+ {
+  "id": "s02-video",
+  "slot": "video",
+  "file": "gen/s02-video.mp4",
+  "script": "s02",
+  "caption": "Uninstalled an app and lost your metafields? 😶\n\nMost backup apps skip metafields and metaobjects. Sbit backs them up, with 23 more data types.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup"
  }
 ]
