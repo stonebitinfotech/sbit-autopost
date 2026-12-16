@@ -112,5 +112,19 @@
   "file": "gen/s02-video.mp4",
   "script": "s02",
   "caption": "Uninstalled an app and lost your metafields? 😶\n\nMost backup apps skip metafields and metaobjects. Sbit backs them up, with 23 more data types.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup"
+ },
+ {
+  "id": "s03-video",
+  "slot": "video",
+  "file": "gen/s03-video.mp4",
+  "script": "s03",
+  "caption": "Big sale coming? Back up before you bulk edit 🛍️\n\nOne wrong edit can wipe out your best sellers. Sbit exports your whole store in one click and restores only what broke.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
+ },
+ {
+  "id": "s05-reel",
+  "slot": "reel",
+  "file": "gen/s05-reel.mp4",
+  "script": "s05",
+  "caption": "Shopify can't undo your mistakes. Sbit can 🤔\n\nLink in bio 👆\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
  }
 ]
