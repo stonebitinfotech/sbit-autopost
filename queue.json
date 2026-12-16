@@ -126,5 +126,19 @@
   "file": "gen/s05-reel.mp4",
   "script": "s05",
   "caption": "Shopify can't undo your mistakes. Sbit can 🤔\n\nLink in bio 👆\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
+ },
+ {
+  "id": "s04-video",
+  "slot": "video",
+  "file": "gen/s04-video.mp4",
+  "script": "s04",
+  "caption": "Bulk edit gone wrong? 😱\n\nShopify can't undo it. Sbit restores your products from a backup, and the orders you already got stay safe.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup"
+ },
+ {
+  "id": "s06-reel",
+  "slot": "reel",
+  "file": "gen/s06-reel.mp4",
+  "script": "s06",
+  "caption": "New country, new store. Copy everything in minutes 🌍\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup"
  }
 ]
