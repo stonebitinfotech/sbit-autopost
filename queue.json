@@ -140,5 +140,19 @@
   "file": "gen/s06-reel.mp4",
   "script": "s06",
   "caption": "New country, new store. Copy everything in minutes 🌍\n\nLink in bio 👆\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup"
+ },
+ {
+  "id": "s05-video",
+  "slot": "video",
+  "file": "gen/s05-video.mp4",
+  "script": "s05",
+  "caption": "Shopify can't undo your own mistakes 🤔\n\nA bad import, a deleted collection, a broken theme. Sbit keeps backups of 25 data types so you can restore what you need.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
+ },
+ {
+  "id": "s07-reel",
+  "slot": "reel",
+  "file": "gen/s07-reel.mp4",
+  "script": "s07",
+  "caption": "Backup mistake #1: only saving your products 🚩\n\nLink in bio 👆\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
  }
 ]
