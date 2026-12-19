@@ -161,5 +161,12 @@
   "file": "gen/s06-video.mp4",
   "script": "s06",
   "caption": "Launching a store for a new country? 🌍\n\nExport your main store, upload the ZIP to the new one, and pick what to bring over. Ready in minutes, no CSV mess.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup"
+ },
+ {
+  "id": "s07-video",
+  "slot": "video",
+  "file": "gen/s07-video.mp4",
+  "script": "s07",
+  "caption": "3 backup mistakes Shopify owners make 🚩\n\n1. Only backing up products\n2. Backing up only when you remember\n3. No easy way to restore\n\nSbit fixes all three.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
  }
 ]
