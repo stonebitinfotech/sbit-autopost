@@ -175,5 +175,12 @@
   "file": "gen/s08-video.mp4",
   "script": "s08",
   "caption": "Freelancers and agencies: back up before you touch a client's store 💻\n\nSbit gives you a full before-version of 25 data types, and you restore only what you changed.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup"
+ },
+ {
+  "id": "s09-video",
+  "slot": "video",
+  "file": "gen/s09-video.mp4",
+  "script": "s09",
+  "caption": "Redesign your store without risking live sales 🎨\n\nExport your live store with Sbit, upload it to a development store, and test on a real copy.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup"
  }
 ]
