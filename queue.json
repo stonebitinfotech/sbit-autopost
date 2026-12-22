@@ -182,5 +182,12 @@
   "file": "gen/s09-video.mp4",
   "script": "s09",
   "caption": "Redesign your store without risking live sales 🎨\n\nExport your live store with Sbit, upload it to a development store, and test on a real copy.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup"
+ },
+ {
+  "id": "s10-video",
+  "slot": "video",
+  "file": "gen/s10-video.mp4",
+  "script": "s10",
+  "caption": "Need every order since day one? 🧾\n\nSbit backs up your full order history, not just recent orders, along with customers, products and more.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
  }
 ]
