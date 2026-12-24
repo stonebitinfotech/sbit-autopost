@@ -196,5 +196,12 @@
   "file": "gen/s11-video.mp4",
   "script": "s11",
   "caption": "What happens to your store at 2 AM? 🌙\n\nWith Sbit, it quietly backs itself up. Set the schedule once, and wake up to a fresh backup.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup"
+ },
+ {
+  "id": "s12-video",
+  "slot": "video",
+  "file": "gen/s12-video.mp4",
+  "script": "s12",
+  "caption": "Built custom content with metaobjects? Back it up 🧩\n\nFAQs, size guides, lookbooks: Sbit backs up metaobjects and metafields, plus 23 more data types.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup"
  }
 ]
