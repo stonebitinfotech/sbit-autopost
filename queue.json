@@ -203,5 +203,12 @@
   "file": "gen/s12-video.mp4",
   "script": "s12",
   "caption": "Built custom content with metaobjects? Back it up 🧩\n\nFAQs, size guides, lookbooks: Sbit backs up metaobjects and metafields, plus 23 more data types.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifydeveloper #ecommerce #storebackup"
+ },
+ {
+  "id": "s13-video",
+  "slot": "video",
+  "file": "gen/s13-video.mp4",
+  "script": "s13",
+  "caption": "About to delete old products? Back them up first 🗑️\n\nSbit keeps a copy, so you can bring products back next season with a few clicks.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup"
  }
 ]
