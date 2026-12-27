@@ -217,5 +217,12 @@
   "file": "gen/s14-video.mp4",
   "script": "s14",
   "caption": "Opening a wholesale store next to your retail one? 📦\n\nExport your retail store, upload the ZIP, choose what to copy, then just adjust prices.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup"
+ },
+ {
+  "id": "s15-video",
+  "slot": "video",
+  "file": "gen/s15-video.mp4",
+  "script": "s15",
+  "caption": "Who can see your store data? 🔐\n\nSbit encrypts every backup with AES-256, uploads over HTTPS, and only your store can access it. Delete anytime.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
  }
 ]
