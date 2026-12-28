@@ -224,5 +224,12 @@
   "file": "gen/s15-video.mp4",
   "script": "s15",
   "caption": "Who can see your store data? 🔐\n\nSbit encrypts every backup with AES-256, uploads over HTTPS, and only your store can access it. Delete anytime.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
+ },
+ {
+  "id": "s16-video",
+  "slot": "video",
+  "file": "gen/s16-video.mp4",
+  "script": "s16",
+  "caption": "Free or Pro? 💰\n\nFree: 1 GB storage, monthly auto backups, all 25 data types.\nPro ($14.99/mo): daily backups, unlimited storage, copy to another store.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
  }
 ]
