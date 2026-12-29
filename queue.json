@@ -231,5 +231,12 @@
   "file": "gen/s16-video.mp4",
   "script": "s16",
   "caption": "Free or Pro? 💰\n\nFree: 1 GB storage, monthly auto backups, all 25 data types.\nPro ($14.99/mo): daily backups, unlimited storage, copy to another store.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
+ },
+ {
+  "id": "s17-video",
+  "slot": "video",
+  "file": "gen/s17-video.mp4",
+  "script": "s17",
+  "caption": "Deleted one collection? Restore just that 🙈\n\n1. Open a backup from before\n2. Tick collections only\n3. Hit restore\n\nEverything else stays untouched.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup"
  }
 ]
