@@ -245,5 +245,12 @@
   "file": "gen/s18-video.mp4",
   "script": "s18",
   "caption": "3 safety habits for every Shopify store ✅\n\n1. Automatic backups\n2. Back up before every big change\n3. Know how to restore\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #ecommercetips #smallbusiness #storebackup"
+ },
+ {
+  "id": "s19-video",
+  "slot": "video",
+  "file": "gen/s19-video.mp4",
+  "script": "s19",
+  "caption": "CSV import overwrote your product descriptions? 📄\n\nRestore them from last night's backup with Sbit, in a few clicks.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup"
  }
 ]
