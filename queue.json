@@ -252,5 +252,12 @@
   "file": "gen/s19-video.mp4",
   "script": "s19",
   "caption": "CSV import overwrote your product descriptions? 📄\n\nRestore them from last night's backup with Sbit, in a few clicks.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifytips #ecommerce #storebackup"
+ },
+ {
+  "id": "s20-video",
+  "slot": "video",
+  "file": "gen/s20-video.mp4",
+  "script": "s20",
+  "caption": "Rebranding? Don't rebuild your store from zero ✨\n\nExport your current store with Sbit, upload it to the new one, and choose what to bring.\n\nSbit: Store Backup & Restore, free on the Shopify App Store 👉 link in bio\n\n#shopify #shopifyapp #shopifystore #ecommerce #storebackup"
  }
 ]
